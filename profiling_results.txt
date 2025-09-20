@@ -1,0 +1,28 @@
+Table: lead_logs
+Null Counts: {'id': 0, 'lead_id': 0, 'source_category': 0, 'created_at': 0, 'preferred_location': 0, 'timezone_location': 0, 'current_status': 0}
+Distinct Counts: {'id': 8, 'lead_id': 5, 'source_category': 2, 'created_at': 5, 'preferred_location': 3, 'timezone_location': 1, 'current_status': 5}
+
+Table: user_referrals
+Null Counts: {'referral_at': 0, 'referral_id': 0, 'referee_id': 3, 'referee_name': 3, 'referee_phone': 0, 'referral_reward_id': 38, 'referral_source': 0, 'referrer_id': 13, 'transaction_id': 13, 'updated_at': 0, 'user_referral_status_id': 0}
+Distinct Counts: {'referral_at': 44, 'referral_id': 46, 'referee_id': 37, 'referee_name': 35, 'referee_phone': 33, 'referral_reward_id': 3, 'referral_source': 3, 'referrer_id': 13, 'transaction_id': 27, 'updated_at': 40, 'user_referral_status_id': 3}
+
+Table: user_referral_logs
+Null Counts: {'id': 0, 'user_referral_id': 0, 'source_transaction_id': 79, 'created_at': 0, 'is_reward_granted': 0}
+Distinct Counts: {'id': 96, 'user_referral_id': 78, 'source_transaction_id': 17, 'created_at': 96, 'is_reward_granted': 2}
+
+Table: user_logs
+Null Counts: {'id': 0, 'user_id': 0, 'name': 0, 'phone_number': 0, 'homeclub': 0, 'timezone_homeclub': 0, 'membership_expired_date': 0, 'is_deleted': 0}
+Distinct Counts: {'id': 29, 'user_id': 9, 'name': 7, 'phone_number': 9, 'homeclub': 6, 'timezone_homeclub': 2, 'membership_expired_date': 9, 'is_deleted': 2}
+
+Table: user_referral_statuses
+Null Counts: {'id': 0, 'description': 0, 'created_at': 0}
+Distinct Counts: {'id': 3, 'description': 3, 'created_at': 2}
+
+Table: referral_rewards
+Null Counts: {'id': 0, 'reward_value': 0, 'created_at': 0, 'reward_type': 0}
+Distinct Counts: {'id': 3, 'reward_value': 3, 'created_at': 3, 'reward_type': 1}
+
+Table: paid_transactions
+Null Counts: {'transaction_id': 0, 'transaction_status': 0, 'transaction_at': 0, 'transaction_location': 0, 'timezone_transaction': 0, 'transaction_type': 0}
+Distinct Counts: {'transaction_id': 14, 'transaction_status': 1, 'transaction_at': 14, 'transaction_location': 6, 'timezone_transaction': 2, 'transaction_type': 2}
+

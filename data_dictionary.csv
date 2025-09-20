@@ -1,0 +1,11 @@
+Column Name,Description
+referral_id,Unique identifier for the referral
+referral_source,Source of the referral (e.g., User Sign Up, Draft Transaction, Lead)
+referral_at,Timestamp of the referral
+referrer_id,Unique identifier for the referrer
+referee_id,Unique identifier for the referee
+transaction_id,Unique identifier for the transaction
+transaction_status,Status of the transaction (e.g., PAID, DRAFT)
+reward_value,Value of the referral reward
+reward_status,Status of the reward (e.g., Berhasil, Gagal)
+is_business_logic_valid,Boolean indicating if the referral meets valid business logic
